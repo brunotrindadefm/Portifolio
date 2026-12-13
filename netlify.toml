@@ -1,0 +1,9 @@
+[build]
+  command = "true"
+  publish = "."
+
+[[redirects]]
+  from = "/*"
+  to = "https://brunotrindade-portfolio.vercel.app/:splat"
+  status = 301
+  force = true
